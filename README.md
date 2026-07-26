@@ -1,15 +1,19 @@
-# SCNet CP2K Guide
+# SCNet CP2K 超算指南
 
-CP2K on SCNet HPC clusters — environment setup, basis naming, and version-specific syntax.
+CP2K 在国家超算并行科技平台（SCNet）各集群上的使用指南——环境配置、基组命名与版本差异。
 
-## What's Included
+## 内容概览
 
-- Cluster availability matrix
-- Environment setup (LD_LIBRARY_PATH)
-- Basis set naming per element
-- SLURM/PBS submission templates
-- Version-specific pitfalls (9.1/2024.1/2025.1)
+- 集群可用性矩阵（哪些集群支持 CP2K、各版本情况）
+- 环境变量配置（LD_LIBRARY_PATH）
+- 各元素基组命名规则
+- SLURM/PBS 作业提交模板
+- 版本特异性注意事项（9.1 / 2024.1 / 2025.1）
 
-## License
+## 适用场景
+
+在 SCNet 集群上使用 CP2K 进行 DFT、AIMD 等第一性原理计算的用户。
+
+## 许可证
 
 Apache License 2.0
